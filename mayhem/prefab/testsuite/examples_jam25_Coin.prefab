@@ -1,0 +1,70 @@
+{
+  "obj": {
+    "children": [],
+    "components": [
+      {
+        "data": {
+          "args": {
+            "floorCast": "",
+            "noCast": "0"
+          },
+          "script": 14983157826919407508
+        },
+        "enabled": true,
+        "id": 0,
+        "name": "Code",
+        "uuid": 14364518929117375858
+      },
+      {
+        "data": {
+          "bounce": 0.0,
+          "friction": 0.800000011920929,
+          "halfExtend": [
+            0.09999999403953552,
+            0.09999999403953552,
+            0.09999999403953552
+          ],
+          "isTrigger": true,
+          "maskRead": 4,
+          "maskWrite": 0,
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "type": 1
+        },
+        "enabled": true,
+        "id": 5,
+        "name": "Collision-Body",
+        "uuid": 7891004927505572530
+      }
+    ],
+    "enabled": true,
+    "name": "Coin",
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "propOverrides": {},
+    "proportionalScale": false,
+    "rot": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "selectable": true,
+    "uuid": 794755115,
+    "uuidPrefab": 0,
+    "visMask": 1
+  },
+  "uuid": 1066636061,
+  "version": 2
+}

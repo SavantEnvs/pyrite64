@@ -1,0 +1,9 @@
+project: savantenvs/pyrite64
+target: bci
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/bci/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_bci
+    libfuzzer: true
+    timeout: 10

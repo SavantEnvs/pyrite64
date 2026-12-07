@@ -1,0 +1,459 @@
+{
+  "conf": {
+    "audioFreq": 32000,
+    "clearColor": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "doClearColor": false,
+    "doClearDepth": true,
+    "fbFormat": 0,
+    "fbHeight": 240,
+    "fbWidth": 320,
+    "filter": 1,
+    "frameLimit": 0,
+    "gravity": [
+      0.0,
+      -1.5679999589920044,
+      0.0
+    ],
+    "interpolatePhysicsTransforms": true,
+    "layers2D": [
+      {
+        "blender": 0,
+        "depthCompare": false,
+        "depthWrite": false,
+        "fog": false,
+        "fogColor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fogColorMode": 0,
+        "fogMax": 0.0,
+        "fogMin": 0.0,
+        "lightMode": 0,
+        "name": "2D"
+      }
+    ],
+    "layers3D": [
+      {
+        "blender": 0,
+        "depthCompare": true,
+        "depthWrite": true,
+        "fog": false,
+        "fogColor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fogColorMode": 0,
+        "fogMax": 0.0,
+        "fogMin": 0.0,
+        "lightMode": 0,
+        "name": "3D Opaque"
+      },
+      {
+        "blender": 5242944,
+        "depthCompare": true,
+        "depthWrite": false,
+        "fog": false,
+        "fogColor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fogColorMode": 0,
+        "fogMax": 0.0,
+        "fogMin": 0.0,
+        "lightMode": 0,
+        "name": "3D Transp."
+      }
+    ],
+    "layersPtx": [
+      {
+        "blender": 0,
+        "depthCompare": true,
+        "depthWrite": true,
+        "fog": false,
+        "fogColor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fogColorMode": 0,
+        "fogMax": 0.0,
+        "fogMin": 0.0,
+        "lightMode": 0,
+        "name": "PTX Opaque"
+      }
+    ],
+    "name": "Test-HDR",
+    "physicsTickRate": 50,
+    "positionSolverIterations": 6,
+    "renderPipeline": 1,
+    "renderScale": 100.0,
+    "velocitySolverIterations": 7
+  },
+  "graph": {
+    "children": [
+      {
+        "children": [],
+        "components": [
+          {
+            "data": {
+              "aspect": 0.0,
+              "far": 20.0,
+              "fov": 75.0,
+              "mode": 0,
+              "near": 0.09999999403953552,
+              "orthoSize": 0.029999999329447746,
+              "projection": 0,
+              "targetMode": 0,
+              "targetObjUUID": 0,
+              "visMask": 255,
+              "vpOffset": [
+                0,
+                0
+              ],
+              "vpSize": [
+                320,
+                240
+              ]
+            },
+            "enabled": true,
+            "id": 3,
+            "name": "Camera",
+            "uuid": 6861070724920102890
+          },
+          {
+            "data": {
+              "color": [
+                0.21960784494876862,
+                0.21960784494876862,
+                0.21960784494876862,
+                1.0
+              ],
+              "index": 0,
+              "size": 0.5,
+              "type": 0
+            },
+            "enabled": true,
+            "id": 2,
+            "name": "Light",
+            "uuid": 5369227321237037028
+          }
+        ],
+        "enabled": true,
+        "name": "Cam",
+        "pos": [
+          0.0,
+          1.1962729692459106,
+          1.4876134395599365
+        ],
+        "propOverrides": {},
+        "proportionalScale": false,
+        "rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "selectable": true,
+        "uuid": 575301774,
+        "uuidPrefab": 0,
+        "visMask": 1
+      },
+      {
+        "children": [],
+        "components": [],
+        "enabled": true,
+        "name": "Title-Card (3)",
+        "pos": [
+          -2.5367894172668457,
+          2.1493871212005615,
+          -0.9722168445587158
+        ],
+        "propOverrides": {
+          "17807472640229936847": "9:HDR Test"
+        },
+        "proportionalScale": false,
+        "rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "selectable": true,
+        "uuid": 1256502480,
+        "uuidPrefab": 2150773366,
+        "visMask": 1
+      },
+      {
+        "children": [],
+        "components": [
+          {
+            "data": {
+              "culling": false,
+              "layerIdx": 0,
+              "material": {
+                "depth": 0,
+                "env": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "fresnel": 0,
+                "fresnelColor": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "lighting": true,
+                "prim": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "setDepth": false,
+                "setEnv": false,
+                "setFresnel": false,
+                "setLighting": false,
+                "setPrim": false
+              },
+              "meshFilter": "",
+              "model": 67300967874118795
+            },
+            "enabled": true,
+            "id": 1,
+            "name": "Model",
+            "uuid": 13442071981727641374
+          },
+          {
+            "data": {
+              "maskRead": 255,
+              "maskWrite": 255,
+              "meshFilter": "",
+              "modelUUID": 67300967874118795
+            },
+            "enabled": true,
+            "id": 4,
+            "name": "Collision-Mesh",
+            "uuid": 3651014272897512695
+          },
+          {
+            "data": {
+              "audioUUID": 4815954210761963144,
+              "autoPlay": true,
+              "loop": true,
+              "volume": 0.5
+            },
+            "enabled": true,
+            "id": 6,
+            "name": "Audio (2D)",
+            "uuid": 8319079502621694004
+          }
+        ],
+        "enabled": true,
+        "name": "New Object (7)",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "propOverrides": {},
+        "proportionalScale": false,
+        "rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.6399999856948853,
+          0.6399999856948853,
+          0.6399999856948853
+        ],
+        "selectable": true,
+        "uuid": 1879164825,
+        "uuidPrefab": 0,
+        "visMask": 1
+      },
+      {
+        "children": [],
+        "components": [
+          {
+            "data": {
+              "args": {
+                "sceneId": "5",
+                "sceneLoadId": ""
+              },
+              "script": 14843118101605764375
+            },
+            "enabled": true,
+            "id": 0,
+            "name": "Code",
+            "uuid": 11510411095933357027
+          },
+          {
+            "data": {
+              "bounce": 0.0,
+              "friction": 0.800000011920929,
+              "halfExtend": [
+                0.29999998211860657,
+                0.29999998211860657,
+                0.29999998211860657
+              ],
+              "isTrigger": true,
+              "maskRead": 1,
+              "maskWrite": 1,
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "type": 0
+            },
+            "enabled": true,
+            "id": 5,
+            "name": "Collision-Body",
+            "uuid": 13688852649584821961
+          }
+        ],
+        "enabled": true,
+        "name": "Load",
+        "pos": [
+          -1.0,
+          0.29999998211860657,
+          -0.3999999761581421
+        ],
+        "propOverrides": {},
+        "proportionalScale": false,
+        "rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "selectable": true,
+        "uuid": 2389200001,
+        "uuidPrefab": 0,
+        "visMask": 1
+      },
+      {
+        "children": [],
+        "components": [],
+        "enabled": true,
+        "name": "Player (9)",
+        "pos": [
+          0.0,
+          0.0,
+          1.9430794715881348
+        ],
+        "propOverrides": {
+          "11272843812465326562": "1:0.090000,0.090000,0.090000",
+          "13911321452997764027": "1:-0.272651,0.000000,1.515492",
+          "9467563534403475754": "0:0.000000,0.000000,0.000000,1.000000"
+        },
+        "proportionalScale": false,
+        "rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.09000000357627869,
+          0.09000000357627869,
+          0.09000000357627869
+        ],
+        "selectable": true,
+        "uuid": 3554183365,
+        "uuidPrefab": 3372488998,
+        "visMask": 1
+      },
+      {
+        "children": [],
+        "components": [],
+        "enabled": true,
+        "name": "Coin (10)",
+        "pos": [
+          -0.6033968329429626,
+          4.882812390860636e-06,
+          0.48682937026023865
+        ],
+        "propOverrides": {
+          "11272843812465326562": "1:1.000000,1.000000,1.000000",
+          "13911321452997764027": "1:-2.178263,0.000005,0.329143",
+          "9467563534403475754": "0:0.000000,0.000000,0.000000,1.000000"
+        },
+        "proportionalScale": false,
+        "rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "selectable": true,
+        "uuid": 3158561178,
+        "uuidPrefab": 1066636061,
+        "visMask": 1
+      }
+    ],
+    "components": [],
+    "enabled": true,
+    "name": "Scene",
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "propOverrides": {},
+    "proportionalScale": false,
+    "rot": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "selectable": true,
+    "uuid": 4252910706,
+    "uuidPrefab": 0,
+    "visMask": 1
+  },
+  "version": 2
+}

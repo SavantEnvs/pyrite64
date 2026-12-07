@@ -1,0 +1,137 @@
+{
+  "obj": {
+    "children": [],
+    "components": [
+      {
+        "data": {
+          "culling": false,
+          "layerIdx": 0,
+          "material": {
+            "depth": 0,
+            "env": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "fresnel": 2,
+            "fresnelColor": [
+              0.7782257795333862,
+              0.7782257795333862,
+              0.7782257795333862,
+              1.0
+            ],
+            "lighting": true,
+            "prim": [
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "setDepth": false,
+            "setEnv": false,
+            "setFresnel": true,
+            "setLighting": false,
+            "setPrim": true
+          },
+          "meshFilter": "",
+          "model": 10939121960889249575
+        },
+        "enabled": true,
+        "id": 1,
+        "name": "Model",
+        "uuid": 8855416690646441623
+      },
+      {
+        "data": {
+          "bounce": 0.0,
+          "friction": 0.800000011920929,
+          "halfExtend": [
+            1.875,
+            1.875,
+            1.875
+          ],
+          "isTrigger": true,
+          "maskRead": 4,
+          "maskWrite": 0,
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "type": 1
+        },
+        "enabled": true,
+        "id": 5,
+        "name": "Collision-Body",
+        "uuid": 17155583793980512750
+      },
+      {
+        "data": {
+          "args": {
+            "": "10",
+            "Coin-Amount": "",
+            "coinAmount": "5",
+            "fadeTimer": "",
+            "state": ""
+          },
+          "script": 14790936481723831464
+        },
+        "enabled": true,
+        "id": 0,
+        "name": "Code",
+        "uuid": 16810290497791999707
+      },
+      {
+        "data": {
+          "bounce": 0.0,
+          "friction": 0.800000011920929,
+          "halfExtend": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "isTrigger": false,
+          "maskRead": 0,
+          "maskWrite": 3,
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "type": 1
+        },
+        "enabled": true,
+        "id": 5,
+        "name": "Collision-Body",
+        "uuid": 1503277676867244821
+      }
+    ],
+    "enabled": true,
+    "name": "Void",
+    "pos": [
+      -2.0384361743927,
+      0.3422049283981323,
+      1.3026245832443237
+    ],
+    "propOverrides": {},
+    "proportionalScale": false,
+    "rot": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "scale": [
+      0.3199999928474426,
+      0.3199999928474426,
+      0.3199999928474426
+    ],
+    "selectable": true,
+    "uuid": 3124238361,
+    "uuidPrefab": 0,
+    "visMask": 1
+  },
+  "uuid": 3258852297,
+  "version": 2
+}

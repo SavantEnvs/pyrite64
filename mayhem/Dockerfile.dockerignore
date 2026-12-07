@@ -1,0 +1,3 @@
+# Build output of mayhem/build.sh and upstream build dirs: never part of the image context.
+mayhem/build/
+/build/

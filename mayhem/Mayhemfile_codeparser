@@ -1,0 +1,9 @@
+project: savantenvs/pyrite64
+target: codeparser
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/codeparser/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_codeparser
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,441 @@
+{
+  "conf": {
+    "audioFreq": 32000,
+    "clearColor": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "doClearColor": false,
+    "doClearDepth": false,
+    "fbFormat": 0,
+    "fbHeight": 240,
+    "fbWidth": 320,
+    "filter": 1,
+    "frameLimit": 1,
+    "gravity": [
+      0.0,
+      -1.5679999589920044,
+      0.0
+    ],
+    "interpolatePhysicsTransforms": true,
+    "layers2D": [
+      {
+        "blender": 0,
+        "depthCompare": false,
+        "depthWrite": false,
+        "fog": false,
+        "fogColor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fogColorMode": 0,
+        "fogMax": 0.0,
+        "fogMin": 0.0,
+        "lightMode": 0,
+        "name": "2D"
+      }
+    ],
+    "layers3D": [
+      {
+        "blender": 0,
+        "depthCompare": true,
+        "depthWrite": true,
+        "fog": false,
+        "fogColor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fogColorMode": 0,
+        "fogMax": 0.0,
+        "fogMin": 0.0,
+        "lightMode": 0,
+        "name": "3D Opaque"
+      },
+      {
+        "blender": 5242944,
+        "depthCompare": true,
+        "depthWrite": false,
+        "fog": false,
+        "fogColor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fogColorMode": 0,
+        "fogMax": 0.0,
+        "fogMin": 0.0,
+        "lightMode": 0,
+        "name": "3D Transp."
+      }
+    ],
+    "layersPtx": [
+      {
+        "blender": 0,
+        "depthCompare": true,
+        "depthWrite": true,
+        "fog": false,
+        "fogColor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fogColorMode": 0,
+        "fogMax": 0.0,
+        "fogMin": 0.0,
+        "lightMode": 0,
+        "name": "PTX Opaque"
+      }
+    ],
+    "name": "Menu",
+    "physicsTickRate": 50,
+    "positionSolverIterations": 6,
+    "renderPipeline": 2,
+    "renderScale": 100.0,
+    "velocitySolverIterations": 7
+  },
+  "graph": {
+    "children": [
+      {
+        "children": [],
+        "components": [
+          {
+            "data": {
+              "aspect": 0.0,
+              "far": 20.0,
+              "fov": 75.0,
+              "mode": 0,
+              "near": 0.09999999403953552,
+              "orthoSize": 3.0,
+              "projection": 0,
+              "targetMode": 0,
+              "targetObjUUID": 0,
+              "visMask": 255,
+              "vpOffset": [
+                0,
+                0
+              ],
+              "vpSize": [
+                320,
+                240
+              ]
+            },
+            "enabled": true,
+            "id": 3,
+            "name": "Camera",
+            "uuid": 16427684098203612843
+          },
+          {
+            "data": {
+              "color": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "index": 0,
+              "size": 0.5,
+              "type": 0
+            },
+            "enabled": true,
+            "id": 2,
+            "name": "Light",
+            "uuid": 9788230890520147479
+          },
+          {
+            "data": {
+              "audioUUID": 12762515812550342741,
+              "autoPlay": true,
+              "loop": true,
+              "volume": 0.6000000238418579
+            },
+            "enabled": true,
+            "id": 6,
+            "name": "Audio (2D)",
+            "uuid": 5073560434412074309
+          },
+          {
+            "data": {
+              "args": {
+                "texTitle": "2964391784926037551"
+              },
+              "script": 13892553063188281069
+            },
+            "enabled": true,
+            "id": 0,
+            "name": "Code",
+            "uuid": 7449883661690250439
+          },
+          {
+            "data": {
+              "asset": 632490924792972403,
+              "autoRun": false,
+              "objRefs": {
+                "0": 2325492290
+              },
+              "varDefaults": {}
+            },
+            "enabled": true,
+            "id": 9,
+            "name": "Node Graph",
+            "uuid": 4032697254049382714
+          }
+        ],
+        "enabled": true,
+        "name": "Cam",
+        "pos": [
+          0.09999999403953552,
+          0.09999999403953552,
+          3.0999999046325684
+        ],
+        "propOverrides": {},
+        "proportionalScale": false,
+        "rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "selectable": true,
+        "uuid": 2825094749,
+        "uuidPrefab": 0,
+        "visMask": 1
+      },
+      {
+        "children": [],
+        "components": [
+          {
+            "data": {
+              "culling": false,
+              "layerIdx": 0,
+              "material": {
+                "depth": 0,
+                "env": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "fresnel": 0,
+                "fresnelColor": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "lighting": true,
+                "prim": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "setDepth": true,
+                "setEnv": false,
+                "setFresnel": false,
+                "setLighting": false,
+                "setPrim": false
+              },
+              "meshFilter": "",
+              "model": 3490146552000525650
+            },
+            "enabled": true,
+            "id": 1,
+            "name": "Model",
+            "uuid": 7977984767214092972
+          },
+          {
+            "data": {
+              "objectUUID": 2825094749,
+              "type": 2,
+              "usePos": true,
+              "useRot": false,
+              "useScale": false
+            },
+            "enabled": true,
+            "id": 7,
+            "name": "Constraint",
+            "uuid": 17193749350125483216
+          },
+          {
+            "data": {
+              "args": {
+                "axisX": "0",
+                "axisY": "1",
+                "axisZ": "0",
+                "radius": "",
+                "speed": "0.1",
+                "type": "1"
+              },
+              "script": 14292327376580313433
+            },
+            "enabled": true,
+            "id": 0,
+            "name": "Code",
+            "uuid": 16452073701336549970
+          }
+        ],
+        "enabled": true,
+        "name": "Skybox",
+        "pos": [
+          -1.100000023841858,
+          0.0,
+          -5.400000095367432
+        ],
+        "propOverrides": {},
+        "proportionalScale": false,
+        "rot": [
+          -0.4877363443374634,
+          -0.5450246930122375,
+          0.6223080158233643,
+          -0.27891606092453003
+        ],
+        "scale": [
+          0.9599999785423279,
+          0.9754871726036072,
+          0.9600003361701965
+        ],
+        "selectable": true,
+        "uuid": 1803225908,
+        "uuidPrefab": 0,
+        "visMask": 1
+      },
+      {
+        "children": [],
+        "components": [
+          {
+            "data": {
+              "culling": false,
+              "layerIdx": 0,
+              "material": {
+                "depth": 0,
+                "env": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "fresnel": 0,
+                "fresnelColor": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "lighting": true,
+                "prim": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "setDepth": false,
+                "setEnv": false,
+                "setFresnel": false,
+                "setLighting": false,
+                "setPrim": false
+              },
+              "meshFilter": "",
+              "model": 6985508143550202785
+            },
+            "enabled": true,
+            "id": 1,
+            "name": "Model",
+            "uuid": 6458194440525757285
+          },
+          {
+            "data": {
+              "halfExtend": [
+                10.0,
+                10.0,
+                10.0
+              ],
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "type": 1
+            },
+            "enabled": true,
+            "id": 8,
+            "name": "Culling",
+            "uuid": 6993190722672049404
+          },
+          {
+            "data": {
+              "args": {},
+              "script": 14119746617858063621
+            },
+            "enabled": true,
+            "id": 0,
+            "name": "Code",
+            "uuid": 8319212738518817560
+          }
+        ],
+        "enabled": true,
+        "name": "Head",
+        "pos": [
+          0.0,
+          -0.3595965504646301,
+          -24.33409309387207
+        ],
+        "propOverrides": {},
+        "proportionalScale": false,
+        "rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.189504012465477,
+          0.189504012465477,
+          0.189504012465477
+        ],
+        "selectable": true,
+        "uuid": 2325492290,
+        "uuidPrefab": 0,
+        "visMask": 1
+      }
+    ],
+    "components": [],
+    "enabled": true,
+    "name": "Scene",
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "propOverrides": {},
+    "proportionalScale": false,
+    "rot": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "selectable": true,
+    "uuid": 4252910706,
+    "uuidPrefab": 0,
+    "visMask": 1
+  },
+  "version": 2
+}

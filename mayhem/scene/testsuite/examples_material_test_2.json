@@ -1,0 +1,1386 @@
+{
+  "conf": {
+    "audioFreq": 32000,
+    "clearColor": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "doClearColor": false,
+    "doClearDepth": true,
+    "fbFormat": 0,
+    "fbHeight": 240,
+    "fbWidth": 320,
+    "filter": 1,
+    "frameLimit": 0,
+    "gravity": [
+      0.0,
+      -9.8100004196167,
+      0.0
+    ],
+    "interpolatePhysicsTransforms": true,
+    "layers2D": [
+      {
+        "blender": 0,
+        "depthCompare": false,
+        "depthWrite": false,
+        "fog": false,
+        "fogColor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fogColorMode": 0,
+        "fogMax": 0.0,
+        "fogMin": 0.0,
+        "lightMode": 0,
+        "name": "2D"
+      }
+    ],
+    "layers3D": [
+      {
+        "blender": 0,
+        "depthCompare": true,
+        "depthWrite": true,
+        "fog": false,
+        "fogColor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fogColorMode": 0,
+        "fogMax": 0.0,
+        "fogMin": 0.0,
+        "lightMode": 0,
+        "name": "3D Opaque"
+      },
+      {
+        "blender": 5242944,
+        "depthCompare": true,
+        "depthWrite": false,
+        "fog": false,
+        "fogColor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fogColorMode": 0,
+        "fogMax": 0.0,
+        "fogMin": 0.0,
+        "lightMode": 0,
+        "name": "3D Transp."
+      }
+    ],
+    "layersPtx": [
+      {
+        "blender": 0,
+        "depthCompare": true,
+        "depthWrite": true,
+        "fog": false,
+        "fogColor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fogColorMode": 0,
+        "fogMax": 0.0,
+        "fogMin": 0.0,
+        "lightMode": 0,
+        "name": "PTX Opaque"
+      }
+    ],
+    "name": "Dungeon",
+    "physicsTickRate": 50,
+    "positionSolverIterations": 6,
+    "renderPipeline": 0,
+    "renderScale": 100.0,
+    "velocitySolverIterations": 7
+  },
+  "graph": {
+    "children": [
+      {
+        "children": [],
+        "components": [
+          {
+            "data": {
+              "color": [
+                0.9274193644523621,
+                0.8263899683952332,
+                0.7404396533966064,
+                0.9803921580314636
+              ],
+              "index": 0,
+              "size": 0.5,
+              "type": 0
+            },
+            "enabled": true,
+            "id": 2,
+            "name": "Light",
+            "uuid": 10134688399478915226
+          }
+        ],
+        "enabled": true,
+        "name": "Light Ambient",
+        "pos": [
+          2.924999952316284,
+          0.0,
+          -1.5749999284744263
+        ],
+        "propOverrides": {},
+        "proportionalScale": false,
+        "rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "selectable": true,
+        "uuid": 3721677788,
+        "uuidPrefab": 0,
+        "visMask": 1
+      },
+      {
+        "children": [],
+        "components": [
+          {
+            "data": {
+              "aspect": 0.0,
+              "far": 25.0,
+              "fov": 65.0,
+              "mode": 0,
+              "near": 0.29999998211860657,
+              "orthoSize": 0.029999999329447746,
+              "projection": 0,
+              "targetMode": 0,
+              "targetObjUUID": 0,
+              "visMask": 255,
+              "vpOffset": [
+                0,
+                0
+              ],
+              "vpSize": [
+                320,
+                240
+              ],
+              "worldOffset": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "enabled": true,
+            "id": 3,
+            "name": "Camera",
+            "uuid": 15864457416725386699
+          },
+          {
+            "data": {
+              "args": {},
+              "script": 14162608406159107062
+            },
+            "enabled": true,
+            "id": 0,
+            "name": "Code",
+            "uuid": 5516131534070135412
+          }
+        ],
+        "enabled": true,
+        "name": "Camera",
+        "pos": [
+          1.399999976158142,
+          2.0999999046325684,
+          2.5999999046325684
+        ],
+        "propOverrides": {},
+        "proportionalScale": false,
+        "rot": [
+          -0.19399437308311462,
+          0.21739916503429413,
+          0.04413415864109993,
+          0.9555919766426086
+        ],
+        "scale": [
+          0.9999990463256836,
+          0.9999992847442627,
+          0.9999982714653015
+        ],
+        "selectable": true,
+        "uuid": 1356565326,
+        "uuidPrefab": 0,
+        "visMask": 1
+      },
+      {
+        "children": [],
+        "components": [
+          {
+            "data": {
+              "culling": false,
+              "layerIdx": 0,
+              "material": {
+                "depth": 0,
+                "env": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "fresnel": 0,
+                "fresnelColor": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "lighting": false,
+                "prim": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "setDepth": false,
+                "setEnv": false,
+                "setFresnel": false,
+                "setLighting": false,
+                "setPrim": false,
+                "tex0": {
+                  "dynPlaceholder": 0,
+                  "dynType": 1,
+                  "mirrorS": false,
+                  "mirrorT": false,
+                  "offset": [
+                    0.0,
+                    0.0
+                  ],
+                  "repeat": [
+                    64.0,
+                    64.0
+                  ],
+                  "scale": [
+                    0,
+                    0
+                  ],
+                  "set": true,
+                  "texSize": [
+                    0,
+                    0
+                  ],
+                  "texUUID": 0
+                },
+                "tex1": {
+                  "dynPlaceholder": 1,
+                  "dynType": 1,
+                  "mirrorS": false,
+                  "mirrorT": false,
+                  "offset": [
+                    0.0,
+                    0.0
+                  ],
+                  "repeat": [
+                    64.0,
+                    64.0
+                  ],
+                  "scale": [
+                    0,
+                    0
+                  ],
+                  "set": true,
+                  "texSize": [
+                    0,
+                    0
+                  ],
+                  "texUUID": 0
+                },
+                "tex2": {
+                  "dynPlaceholder": 0,
+                  "dynType": 1,
+                  "mirrorS": false,
+                  "mirrorT": false,
+                  "offset": [
+                    0.0,
+                    0.0
+                  ],
+                  "repeat": [
+                    64.0,
+                    64.0
+                  ],
+                  "scale": [
+                    0,
+                    0
+                  ],
+                  "set": true,
+                  "texSize": [
+                    0,
+                    0
+                  ],
+                  "texUUID": 0
+                },
+                "tex3": {
+                  "dynPlaceholder": 1,
+                  "dynType": 1,
+                  "mirrorS": false,
+                  "mirrorT": false,
+                  "offset": [
+                    0.0,
+                    0.0
+                  ],
+                  "repeat": [
+                    64.0,
+                    64.0
+                  ],
+                  "scale": [
+                    0,
+                    0
+                  ],
+                  "set": true,
+                  "texSize": [
+                    0,
+                    0
+                  ],
+                  "texUUID": 0
+                }
+              },
+              "meshFilter": "map",
+              "model": 11930039737713098429
+            },
+            "enabled": true,
+            "id": 1,
+            "name": "Model (Static)",
+            "uuid": 5287002582898818146
+          },
+          {
+            "data": {
+              "culling": false,
+              "layerIdx": 1,
+              "material": {
+                "depth": 0,
+                "env": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "fresnel": 0,
+                "fresnelColor": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "lighting": false,
+                "prim": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "setDepth": false,
+                "setEnv": false,
+                "setFresnel": false,
+                "setLighting": false,
+                "setPrim": false,
+                "tex0": {
+                  "dynPlaceholder": 0,
+                  "dynType": 1,
+                  "mirrorS": false,
+                  "mirrorT": false,
+                  "offset": [
+                    0.0,
+                    0.0
+                  ],
+                  "repeat": [
+                    64.0,
+                    64.0
+                  ],
+                  "scale": [
+                    0,
+                    0
+                  ],
+                  "set": true,
+                  "texSize": [
+                    0,
+                    0
+                  ],
+                  "texUUID": 0
+                },
+                "tex1": {
+                  "dynPlaceholder": 1,
+                  "dynType": 1,
+                  "mirrorS": false,
+                  "mirrorT": false,
+                  "offset": [
+                    0.0,
+                    0.0
+                  ],
+                  "repeat": [
+                    64.0,
+                    64.0
+                  ],
+                  "scale": [
+                    0,
+                    0
+                  ],
+                  "set": true,
+                  "texSize": [
+                    0,
+                    0
+                  ],
+                  "texUUID": 0
+                },
+                "tex2": {
+                  "dynPlaceholder": 0,
+                  "dynType": 1,
+                  "mirrorS": false,
+                  "mirrorT": false,
+                  "offset": [
+                    0.0,
+                    0.0
+                  ],
+                  "repeat": [
+                    64.0,
+                    64.0
+                  ],
+                  "scale": [
+                    0,
+                    0
+                  ],
+                  "set": true,
+                  "texSize": [
+                    0,
+                    0
+                  ],
+                  "texUUID": 0
+                },
+                "tex3": {
+                  "dynPlaceholder": 1,
+                  "dynType": 1,
+                  "mirrorS": false,
+                  "mirrorT": false,
+                  "offset": [
+                    0.0,
+                    0.0
+                  ],
+                  "repeat": [
+                    64.0,
+                    64.0
+                  ],
+                  "scale": [
+                    0,
+                    0
+                  ],
+                  "set": true,
+                  "texSize": [
+                    0,
+                    0
+                  ],
+                  "texUUID": 0
+                }
+              },
+              "meshFilter": "water",
+              "model": 11930039737713098429
+            },
+            "enabled": true,
+            "id": 1,
+            "name": "Model (Static)",
+            "uuid": 11588041963690636271
+          },
+          {
+            "data": {
+              "args": {},
+              "script": 14879584888410934081
+            },
+            "enabled": true,
+            "id": 0,
+            "name": "Code",
+            "uuid": 14343896972005975160
+          }
+        ],
+        "enabled": true,
+        "name": "Map",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "propOverrides": {},
+        "proportionalScale": false,
+        "rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          0.3199999928474426,
+          0.3199999928474426,
+          0.3199999928474426
+        ],
+        "selectable": true,
+        "uuid": 2366727899,
+        "uuidPrefab": 0,
+        "visMask": 1
+      },
+      {
+        "children": [
+          {
+            "children": [],
+            "components": [],
+            "enabled": true,
+            "name": "Torch",
+            "pos": [
+              4.25,
+              -0.14999999105930328,
+              0.0
+            ],
+            "propOverrides": {
+              "11272843812465326562": "1:0.159999,0.160000,0.159999",
+              "13911321452997764027": "1:4.250000,-0.150000,0.000000",
+              "9467563534403475754": "0:0.000000,0.709595,0.000000,0.704610"
+            },
+            "proportionalScale": false,
+            "rot": [
+              0.0,
+              0.7095946669578552,
+              0.0,
+              0.7046101093292236
+            ],
+            "scale": [
+              0.1599988341331482,
+              0.1599999964237213,
+              0.1599988341331482
+            ],
+            "selectable": true,
+            "uuid": 279896752,
+            "uuidPrefab": 4049055903,
+            "visMask": 1
+          },
+          {
+            "children": [],
+            "components": [],
+            "enabled": true,
+            "name": "Torch",
+            "pos": [
+              4.25,
+              -0.14999999105930328,
+              0.0
+            ],
+            "propOverrides": {
+              "11272843812465326562": "1:0.159999,0.160000,0.159999",
+              "11584605569303884208": "2:0.741936,1.000000,0.000000,0.000000",
+              "13911321452997764027": "1:2.991877,-0.157394,2.992880",
+              "3488839457666699213": "2:0.000000,0.625000,0.020161,0.000000",
+              "9467563534403475754": "0:0.000000,0.385938,0.000000,0.922525"
+            },
+            "proportionalScale": false,
+            "rot": [
+              0.0,
+              0.7095946669578552,
+              0.0,
+              0.7046101093292236
+            ],
+            "scale": [
+              0.1599988341331482,
+              0.1599999964237213,
+              0.1599988341331482
+            ],
+            "selectable": true,
+            "uuid": 2255464365,
+            "uuidPrefab": 4049055903,
+            "visMask": 1
+          },
+          {
+            "children": [],
+            "components": [],
+            "enabled": true,
+            "name": "Torch",
+            "pos": [
+              4.25,
+              -0.14999999105930328,
+              0.0
+            ],
+            "propOverrides": {
+              "10236984727867728224": "1:1.000005,1.000000,1.000005",
+              "11272843812465326562": "1:0.159999,0.160000,0.159999",
+              "11584605569303884208": "2:0.000000,1.000000,1.000000,0.000000",
+              "12178714381802831912": "0:0.000000,-0.975746,0.000000,-0.218905",
+              "13911321452997764027": "1:0.002437,-0.157393,4.281538",
+              "3488839457666699213": "2:0.000000,0.000000,1.000000,0.000000",
+              "7709831401085926041": "1:0.000000,4.359410,0.000000",
+              "9467563534403475754": "0:0.000000,0.709595,0.000000,0.704610"
+            },
+            "proportionalScale": false,
+            "rot": [
+              0.0,
+              0.7095946669578552,
+              0.0,
+              0.7046101093292236
+            ],
+            "scale": [
+              0.1599988341331482,
+              0.1599999964237213,
+              0.1599988341331482
+            ],
+            "selectable": true,
+            "uuid": 3244110194,
+            "uuidPrefab": 4049055903,
+            "visMask": 1
+          },
+          {
+            "children": [],
+            "components": [],
+            "enabled": true,
+            "name": "Torch",
+            "pos": [
+              4.25,
+              -0.14999999105930328,
+              0.0
+            ],
+            "propOverrides": {
+              "11272843812465326562": "1:0.159999,0.160000,0.159999",
+              "11584605569303884208": "2:1.000000,1.000000,1.000000,0.000000",
+              "13911321452997764027": "1:2.921397,-0.156866,-2.953001",
+              "3488839457666699213": "2:0.790322,0.000000,1.000000,0.000000",
+              "9467563534403475754": "0:0.000000,0.925223,0.000000,0.379424"
+            },
+            "proportionalScale": false,
+            "rot": [
+              0.0,
+              0.7095946669578552,
+              0.0,
+              0.7046101093292236
+            ],
+            "scale": [
+              0.1599988341331482,
+              0.1599999964237213,
+              0.1599988341331482
+            ],
+            "selectable": true,
+            "uuid": 3051432759,
+            "uuidPrefab": 4049055903,
+            "visMask": 1
+          },
+          {
+            "children": [],
+            "components": [],
+            "enabled": true,
+            "name": "Torch",
+            "pos": [
+              4.25,
+              -0.14999999105930328,
+              0.0
+            ],
+            "propOverrides": {
+              "11272843812465326562": "1:0.159999,0.160000,0.159999",
+              "11584605569303884208": "2:1.000000,0.967742,0.000000,0.000000",
+              "13911321452997764027": "1:-0.024949,-0.158637,-4.259039",
+              "3488839457666699213": "2:0.208832,0.995968,0.000000,0.000000",
+              "9467563534403475754": "0:0.000000,0.709595,0.000000,0.704610"
+            },
+            "proportionalScale": false,
+            "rot": [
+              0.0,
+              0.7095946669578552,
+              0.0,
+              0.7046101093292236
+            ],
+            "scale": [
+              0.1599988341331482,
+              0.1599999964237213,
+              0.1599988341331482
+            ],
+            "selectable": true,
+            "uuid": 2222431123,
+            "uuidPrefab": 4049055903,
+            "visMask": 1
+          },
+          {
+            "children": [],
+            "components": [],
+            "enabled": true,
+            "name": "Torch",
+            "pos": [
+              4.25,
+              -0.14999999105930328,
+              0.0
+            ],
+            "propOverrides": {
+              "10236984727867728224": "1:1.000005,1.000000,1.000005",
+              "11272843812465326562": "1:0.159999,0.160000,0.159999",
+              "11584605569303884208": "2:0.000000,1.000000,1.000000,0.000000",
+              "12178714381802831912": "0:0.000000,-0.975746,0.000000,-0.218905",
+              "13911321452997764027": "1:-2.991762,-0.157394,-2.942917",
+              "3488839457666699213": "2:0.000000,0.000000,1.000000,0.000000",
+              "7709831401085926041": "1:0.000000,4.359410,0.000000",
+              "9467563534403475754": "0:0.000000,0.385938,0.000000,0.922525"
+            },
+            "proportionalScale": false,
+            "rot": [
+              0.0,
+              0.7095946669578552,
+              0.0,
+              0.7046101093292236
+            ],
+            "scale": [
+              0.1599988341331482,
+              0.1599999964237213,
+              0.1599988341331482
+            ],
+            "selectable": true,
+            "uuid": 2720111879,
+            "uuidPrefab": 4049055903,
+            "visMask": 1
+          }
+        ],
+        "components": [],
+        "enabled": true,
+        "name": "Torches",
+        "pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "propOverrides": {},
+        "proportionalScale": false,
+        "rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "selectable": true,
+        "uuid": 735678681,
+        "uuidPrefab": 0,
+        "visMask": 1
+      },
+      {
+        "children": [],
+        "components": [
+          {
+            "data": {
+              "culling": false,
+              "layerIdx": 0,
+              "material": {
+                "depth": 0,
+                "env": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "fresnel": 0,
+                "fresnelColor": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "lighting": false,
+                "prim": [
+                  1.0,
+                  0.9466701149940491,
+                  0.8346773982048035,
+                  0.0
+                ],
+                "setDepth": false,
+                "setEnv": false,
+                "setFresnel": false,
+                "setLighting": false,
+                "setPrim": true
+              },
+              "meshFilter": "",
+              "model": 11962311182334554432
+            },
+            "enabled": true,
+            "id": 1,
+            "name": "Model (Static)",
+            "uuid": 6768313611337323746
+          }
+        ],
+        "enabled": true,
+        "name": "Boulder",
+        "pos": [
+          3.8999998569488525,
+          0.09999999403953552,
+          -1.1999999284744263
+        ],
+        "propOverrides": {},
+        "proportionalScale": false,
+        "rot": [
+          0.13353566825389862,
+          -0.7504457235336304,
+          0.016085771843791008,
+          0.6471017599105835
+        ],
+        "scale": [
+          0.15999974310398102,
+          0.15999986231327057,
+          0.15999948978424072
+        ],
+        "selectable": true,
+        "uuid": 4262994049,
+        "uuidPrefab": 0,
+        "visMask": 1
+      },
+      {
+        "children": [],
+        "components": [
+          {
+            "data": {
+              "culling": false,
+              "layerIdx": 0,
+              "material": {
+                "depth": 0,
+                "env": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "fresnel": 0,
+                "fresnelColor": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "lighting": false,
+                "prim": [
+                  0.8826742768287659,
+                  0.9420756101608276,
+                  0.9435483813285828,
+                  0.0
+                ],
+                "setDepth": false,
+                "setEnv": false,
+                "setFresnel": false,
+                "setLighting": false,
+                "setPrim": true
+              },
+              "meshFilter": "",
+              "model": 11962311182334554432
+            },
+            "enabled": true,
+            "id": 1,
+            "name": "Model (Static)",
+            "uuid": 6768313611337323746
+          }
+        ],
+        "enabled": true,
+        "name": "Boulder",
+        "pos": [
+          3.532622814178467,
+          0.06081700697541237,
+          -2.167465925216675
+        ],
+        "propOverrides": {},
+        "proportionalScale": false,
+        "rot": [
+          -0.14543281495571136,
+          0.9165255427360535,
+          -0.150309756398201,
+          -0.3409358263015747
+        ],
+        "scale": [
+          0.1599997580051422,
+          0.1599997878074646,
+          0.15999950468540192
+        ],
+        "selectable": true,
+        "uuid": 1811439333,
+        "uuidPrefab": 0,
+        "visMask": 1
+      },
+      {
+        "children": [],
+        "components": [
+          {
+            "data": {
+              "culling": false,
+              "layerIdx": 0,
+              "material": {
+                "depth": 0,
+                "env": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "fresnel": 0,
+                "fresnelColor": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "lighting": false,
+                "prim": [
+                  0.4150466024875641,
+                  0.7379032373428345,
+                  0.1219920814037323,
+                  1.0
+                ],
+                "setDepth": false,
+                "setEnv": false,
+                "setFresnel": false,
+                "setLighting": false,
+                "setPrim": true
+              },
+              "meshFilter": "",
+              "model": 1931867297459818881
+            },
+            "enabled": true,
+            "id": 1,
+            "name": "Model (Static)",
+            "uuid": 6768313611337323746
+          }
+        ],
+        "enabled": true,
+        "name": "Grass",
+        "pos": [
+          3.6999998092651367,
+          -0.19999998807907104,
+          1.6999999284744263
+        ],
+        "propOverrides": {},
+        "proportionalScale": false,
+        "rot": [
+          0.13353566825389862,
+          -0.7504457235336304,
+          0.016085771843791008,
+          0.6471017599105835
+        ],
+        "scale": [
+          0.15999974310398102,
+          0.15999986231327057,
+          0.15999948978424072
+        ],
+        "selectable": true,
+        "uuid": 3280889382,
+        "uuidPrefab": 0,
+        "visMask": 1
+      },
+      {
+        "children": [],
+        "components": [
+          {
+            "data": {
+              "culling": false,
+              "layerIdx": 0,
+              "material": {
+                "depth": 0,
+                "env": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "fresnel": 0,
+                "fresnelColor": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "lighting": false,
+                "prim": [
+                  0.7379032373428345,
+                  0.718035101890564,
+                  0.12199212610721588,
+                  1.0
+                ],
+                "setDepth": false,
+                "setEnv": false,
+                "setFresnel": false,
+                "setLighting": false,
+                "setPrim": true
+              },
+              "meshFilter": "",
+              "model": 1931867297459818881
+            },
+            "enabled": true,
+            "id": 1,
+            "name": "Model (Static)",
+            "uuid": 6768313611337323746
+          }
+        ],
+        "enabled": true,
+        "name": "Grass",
+        "pos": [
+          1.7314568758010864,
+          -0.19999998807907104,
+          3.5049071311950684
+        ],
+        "propOverrides": {},
+        "proportionalScale": false,
+        "rot": [
+          -0.11950945109128952,
+          0.9291867613792419,
+          -0.06170900538563728,
+          -0.34426942467689514
+        ],
+        "scale": [
+          0.1599997729063034,
+          0.15999986231327057,
+          0.15999941527843475
+        ],
+        "selectable": true,
+        "uuid": 1664887028,
+        "uuidPrefab": 0,
+        "visMask": 1
+      },
+      {
+        "children": [],
+        "components": [
+          {
+            "data": {
+              "culling": false,
+              "layerIdx": 0,
+              "material": {
+                "depth": 0,
+                "env": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "fresnel": 0,
+                "fresnelColor": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "lighting": false,
+                "prim": [
+                  0.7379032373428345,
+                  0.569024384021759,
+                  0.12199212610721588,
+                  1.0
+                ],
+                "setDepth": false,
+                "setEnv": false,
+                "setFresnel": false,
+                "setLighting": false,
+                "setPrim": true
+              },
+              "meshFilter": "",
+              "model": 1931867297459818881
+            },
+            "enabled": true,
+            "id": 1,
+            "name": "Model (Static)",
+            "uuid": 6768313611337323746
+          }
+        ],
+        "enabled": true,
+        "name": "Grass",
+        "pos": [
+          0.8999999761581421,
+          -0.19999998807907104,
+          3.8999998569488525
+        ],
+        "propOverrides": {},
+        "proportionalScale": false,
+        "rot": [
+          -0.08952388912439346,
+          0.9908532500267029,
+          -0.10037897527217865,
+          0.01092727854847908
+        ],
+        "scale": [
+          0.17439991235733032,
+          0.17439985275268555,
+          0.1743994504213333
+        ],
+        "selectable": true,
+        "uuid": 3300691093,
+        "uuidPrefab": 0,
+        "visMask": 1
+      },
+      {
+        "children": [],
+        "components": [
+          {
+            "data": {
+              "culling": false,
+              "layerIdx": 0,
+              "material": {
+                "depth": 0,
+                "env": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "fresnel": 0,
+                "fresnelColor": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "lighting": false,
+                "prim": [
+                  0.5882502198219299,
+                  0.7419354915618896,
+                  0.4487513303756714,
+                  1.0
+                ],
+                "setDepth": false,
+                "setEnv": false,
+                "setFresnel": false,
+                "setLighting": false,
+                "setPrim": true
+              },
+              "meshFilter": "",
+              "model": 1931867297459818881
+            },
+            "enabled": true,
+            "id": 1,
+            "name": "Model (Static)",
+            "uuid": 6768313611337323746
+          }
+        ],
+        "enabled": true,
+        "name": "Grass",
+        "pos": [
+          -2.299999952316284,
+          -0.19999998807907104,
+          -3.3999998569488525
+        ],
+        "propOverrides": {},
+        "proportionalScale": false,
+        "rot": [
+          0.13294421136379242,
+          -0.5488558411598206,
+          -0.02040543593466282,
+          0.8250253200531006
+        ],
+        "scale": [
+          0.15999984741210938,
+          0.15999987721443176,
+          0.15999950468540192
+        ],
+        "selectable": true,
+        "uuid": 315184093,
+        "uuidPrefab": 0,
+        "visMask": 1
+      },
+      {
+        "children": [],
+        "components": [
+          {
+            "data": {
+              "culling": false,
+              "layerIdx": 0,
+              "material": {
+                "depth": 0,
+                "env": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "fresnel": 0,
+                "fresnelColor": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "lighting": false,
+                "prim": [
+                  0.9193548560142517,
+                  0.7957059144973755,
+                  0.22242456674575806,
+                  1.0
+                ],
+                "setDepth": false,
+                "setEnv": false,
+                "setFresnel": false,
+                "setLighting": false,
+                "setPrim": true
+              },
+              "meshFilter": "",
+              "model": 1931867297459818881
+            },
+            "enabled": true,
+            "id": 1,
+            "name": "Model (Static)",
+            "uuid": 6768313611337323746
+          }
+        ],
+        "enabled": true,
+        "name": "Grass",
+        "pos": [
+          -4.080715656280518,
+          -0.19999998807907104,
+          -0.5650449395179749
+        ],
+        "propOverrides": {},
+        "proportionalScale": false,
+        "rot": [
+          0.13353566825389862,
+          -0.7504457235336304,
+          0.016085771843791008,
+          0.6471017599105835
+        ],
+        "scale": [
+          0.15999974310398102,
+          0.15999986231327057,
+          0.15999948978424072
+        ],
+        "selectable": true,
+        "uuid": 3904428440,
+        "uuidPrefab": 0,
+        "visMask": 1
+      },
+      {
+        "children": [],
+        "components": [],
+        "enabled": true,
+        "name": "TorchPair",
+        "pos": [
+          -3.720214366912842,
+          0.0,
+          1.587152123451233
+        ],
+        "propOverrides": {
+          "11272843812465326562": "1:1.000000,1.000000,1.000000",
+          "13544093929287903179": "2:1.000000,0.000000,0.000000,0.000000",
+          "13861833226112173258": "2:1.000000,0.991935,0.000000,0.000000",
+          "13911321452997764027": "1:-3.720214,0.000000,1.587152",
+          "15302307995533326766": "2:1.000000,0.798387,0.000000,0.000000",
+          "3527741291844138641": "2:1.000000,0.000000,0.000000,0.000000",
+          "9467563534403475754": "0:0.000000,0.000000,0.000000,1.000000"
+        },
+        "proportionalScale": false,
+        "rot": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "selectable": true,
+        "uuid": 3548828928,
+        "uuidPrefab": 590708690,
+        "visMask": 1
+      },
+      {
+        "children": [],
+        "components": [
+          {
+            "data": {
+              "culling": false,
+              "layerIdx": 0,
+              "material": {
+                "depth": 0,
+                "env": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "fresnel": 0,
+                "fresnelColor": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "lighting": false,
+                "prim": [
+                  0.7013236880302429,
+                  0.8911290168762207,
+                  0.42041170597076416,
+                  1.0
+                ],
+                "setDepth": false,
+                "setEnv": false,
+                "setFresnel": false,
+                "setLighting": false,
+                "setPrim": true
+              },
+              "meshFilter": "",
+              "model": 1931867297459818881
+            },
+            "enabled": true,
+            "id": 1,
+            "name": "Model (Static)",
+            "uuid": 6768313611337323746
+          }
+        ],
+        "enabled": true,
+        "name": "Grass",
+        "pos": [
+          -4.125964164733887,
+          -0.19999998807907104,
+          0.8548981547355652
+        ],
+        "propOverrides": {},
+        "proportionalScale": false,
+        "rot": [
+          -0.1270330548286438,
+          0.871186375617981,
+          -0.04419446736574173,
+          -0.4721692204475403
+        ],
+        "scale": [
+          0.15839983522891998,
+          0.15839987993240356,
+          0.15839970111846924
+        ],
+        "selectable": true,
+        "uuid": 2572107626,
+        "uuidPrefab": 0,
+        "visMask": 1
+      }
+    ],
+    "components": [],
+    "enabled": true,
+    "name": "Scene",
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "propOverrides": {},
+    "proportionalScale": false,
+    "rot": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "selectable": true,
+    "uuid": 4252910706,
+    "uuidPrefab": 0,
+    "visMask": 1
+  },
+  "version": 2
+}

@@ -1,0 +1,9 @@
+project: savantenvs/pyrite64
+target: scene
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/scene/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_scene
+    libfuzzer: true
+    timeout: 10
